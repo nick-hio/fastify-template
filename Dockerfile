@@ -2,7 +2,7 @@
 
 # keep in sync with "packageManager" in package.json
 # see all versions at https://hub.docker.com/r/oven/bun/tags
-ARG BUN_VERSION=1.4.2
+ARG BUN_VERSION=1.5.0
 
 FROM oven/bun:${BUN_VERSION}-alpine AS base
 WORKDIR /usr/src/app
